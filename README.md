@@ -157,7 +157,7 @@ The following cards display public GitHub activity and the language distribution
 I’m interested in meaningful collaborations, freelance projects, software and web development opportunities, technology education, and connecting with professionals who enjoy building useful products.
 
 - **Email:** [hooman.salehy@gmail.com](mailto:hooman.salehy@gmail.com)
-- **LinkedIn:** [linkedin.com/in/hooman-salehi-412a47284](https://www.linkedin.com/in/hooman-salehi-412a47284)
+- **LinkedIn:** [linkedin.com/in/hooman-salehi-412a47284](https://www.linkedin.com/in/hoomansalehi)
 - **GitHub:** [github.com/HoomanWebPro](https://github.com/HoomanWebPro)
 
 ---
